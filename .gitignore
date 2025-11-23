@@ -8,6 +8,8 @@ fakeddit_dataset/text_my
 datasets/fakeddit_dataset/images_sampled
 datasets/fakeddit_dataset/text_sampled
 
+custom_model/code/model/checkpoints
+
 custom_model/models/checkpoints/*
 
 custom_model/code/graph/dataset/images/*
