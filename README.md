@@ -41,14 +41,15 @@ Installation steps:
 
 2. Download [model, tokenizer](https://drive.google.com/drive/folders/1Cbc4gG6F7qb28IgFBhNVgyWNncOtU6Tt), and [dataset for graph](https://drive.google.com/file/d/1rQw68yzZoa6cLwDNslyjT1rRwK2uGcyL/view).
 3. Put model and tokenizer to custom_model/models/checkpoints, and folders 'images' and 'text' from archive to custom_model/code/graph/dataset.
-4. Run core app:
+4. Put input_text.txt and input_image.jpg with news title and image respectively to custom_model/code/graph.
+5. Run core app:
 
 ```
 cd custom_model/code/deployment
 docker-compose up --build
 ```
 
-5. Run graph builder:
+6. Run graph builder:
 
 ```
 cd custom_model/code/graph
